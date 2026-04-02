@@ -1,0 +1,6 @@
+{
+  "name": "Security",
+  "description": "Supply chain protection, dependency audit, and secret leak detection",
+  "iconName": "shield-lock",
+  "categories": ["security"]
+}
